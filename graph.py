@@ -43,3 +43,4 @@ def calculator():
         global amount
         amount = int(entry.get())
         note2000 = amount //
+        https://docs.google.com/presentation/d/1y3NUCn-YgqG6pfl_enNVPhuEr0dGZJ0PRbnHZY-c9sk/edit?usp=sharing
